@@ -1491,6 +1491,11 @@
       "k": "미나"
     },
     {
+      "e": "MINIMAXB",
+      "i": "BN:MINIMAXB-USDT",
+      "k": "MINIMAXB"
+    },
+    {
       "e": "MIRA",
       "i": "BN:MIRA-USDT",
       "k": "MIRA"
@@ -2261,6 +2266,11 @@
       "k": "비트텐서"
     },
     {
+      "e": "TENCENTB",
+      "i": "BN:TENCENTB-USDT",
+      "k": "TENCENTB"
+    },
+    {
       "e": "TFUEL",
       "i": "BN:TFUEL-USDT",
       "k": "TFUEL"
@@ -2614,6 +2624,11 @@
       "e": "ZEN",
       "i": "BN:ZEN-USDT",
       "k": "ZEN"
+    },
+    {
+      "e": "ZHIPUB",
+      "i": "BN:ZHIPUB-USDT",
+      "k": "ZHIPUB"
     },
     {
       "e": "ZIL",

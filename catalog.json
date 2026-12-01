@@ -1733,6 +1733,10 @@
       "n": "세명전기"
     },
     {
+      "i": "KQ:0175C0",
+      "n": "유캐스트"
+    },
+    {
       "i": "KQ:017650",
       "n": "대림제지"
     },
@@ -5582,7 +5586,7 @@
     },
     {
       "i": "KQ:205500",
-      "n": "넥써쓰"
+      "n": "원"
     },
     {
       "i": "KQ:206400",
@@ -23133,10 +23137,6 @@
       "n": "Bright Horizon Energy Corporation Common Stock"
     },
     {
-      "i": "N:HZO",
-      "n": "MarineMax, Inc. (FL) Common Stock"
-    },
-    {
       "i": "N:IAG",
       "n": "Iamgold Corporation Ordinary Shares"
     },
@@ -28051,10 +28051,6 @@
     {
       "i": "N:VAC",
       "n": "Marriott Vacations Worldwide Corporation Common Stock"
-    },
-    {
-      "i": "N:VAL",
-      "n": "Valaris Limited Common Shares"
     },
     {
       "i": "N:VALE",
@@ -40857,10 +40853,6 @@
       "n": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares"
     },
     {
-      "i": "Q:BCDA",
-      "n": "BioCardia, Inc."
-    },
-    {
       "i": "Q:BCFN",
       "n": "Baron Financials ETF"
     },
@@ -42633,6 +42625,10 @@
       "n": "Core Scientific, Inc."
     },
     {
+      "i": "Q:COSM",
+      "n": "Cosmos Health Inc."
+    },
+    {
       "i": "Q:COST",
       "n": "Costco Wholesale Corporation"
     },
@@ -42719,10 +42715,6 @@
     {
       "i": "Q:CRBP",
       "n": "Corbus Pharmaceuticals Holdings, Inc."
-    },
-    {
-      "i": "Q:CRBU",
-      "n": "Caribou Biosciences, Inc."
     },
     {
       "i": "Q:CRCG",
@@ -42847,10 +42839,6 @@
     {
       "i": "Q:CRY",
       "n": "GraniteShares YieldBOOST CRCL ETF"
-    },
-    {
-      "i": "Q:CSAI",
-      "n": "Cloudastructure, Inc. - Class A Common Stock"
     },
     {
       "i": "Q:CSB",
@@ -43459,10 +43447,6 @@
     {
       "i": "Q:DRUG",
       "n": "Bright Minds Biosciences Inc."
-    },
-    {
-      "i": "Q:DRVN",
-      "n": "Driven Brands Holdings Inc."
     },
     {
       "i": "Q:DSAC",
@@ -44127,10 +44111,6 @@
     {
       "i": "Q:ETS",
       "n": "Elite Express Holding Inc. - Class A Common Stock"
-    },
-    {
-      "i": "Q:EU",
-      "n": "enCore Energy Corp."
     },
     {
       "i": "Q:EUDA",
@@ -45797,10 +45777,6 @@
       "n": "Goldman Sachs Growth Opportunities ETF"
     },
     {
-      "i": "Q:GSHD",
-      "n": "Goosehead Insurance, Inc. - Class A Common Stock"
-    },
-    {
       "i": "Q:GSHR",
       "n": "Gesher Acquisition Corp. II - Class A Ordinary Shares"
     },
@@ -46091,10 +46067,6 @@
     {
       "i": "Q:HFFG",
       "n": "HF Foods Group Inc."
-    },
-    {
-      "i": "Q:HFSP",
-      "n": "TradersAI Large Cap Equity & Cash ETF"
     },
     {
       "i": "Q:HFWA",
@@ -46635,10 +46607,6 @@
     {
       "i": "Q:ICOP",
       "n": "iShares Copper and Metals Mining ETF"
-    },
-    {
-      "i": "Q:ICU",
-      "n": "SeaStar Medical Holding Corporation"
     },
     {
       "i": "Q:ICUI",
@@ -47287,10 +47255,6 @@
     {
       "i": "Q:JACK",
       "n": "Jack In The Box Inc."
-    },
-    {
-      "i": "Q:JAGX",
-      "n": "Jaguar Health, Inc."
     },
     {
       "i": "Q:JAKK",
@@ -50302,7 +50266,7 @@
     },
     {
       "i": "Q:OPHI",
-      "n": "CollPlant Biotechnologies Ltd. - Ordinary Shares"
+      "n": "OptiPhi Computing Ltd. - Ordinary Shares"
     },
     {
       "i": "Q:OPI",
@@ -50343,10 +50307,6 @@
     {
       "i": "Q:OPXS",
       "n": "Optex Systems Holdings, Inc."
-    },
-    {
-      "i": "Q:ORBS",
-      "n": "Eightco Holdings Inc."
     },
     {
       "i": "Q:ORBX",
@@ -51473,10 +51433,6 @@
       "n": "GraniteShares 2x Long P Daily ETF"
     },
     {
-      "i": "Q:PULM",
-      "n": "Pulmatrix, Inc."
-    },
-    {
       "i": "Q:PUR",
       "n": "Defiance Daily Target 2X Long PURR ETF"
     },
@@ -51491,10 +51447,6 @@
     {
       "i": "Q:PVLA",
       "n": "Palvella Therapeutics, Inc."
-    },
-    {
-      "i": "Q:PWCM",
-      "n": "PowerCompute, Inc."
     },
     {
       "i": "Q:PWP",
@@ -53141,6 +53093,10 @@
       "n": "SELLAS Life Sciences Group, Inc."
     },
     {
+      "i": "Q:SLSN",
+      "n": "Solesence, Inc."
+    },
+    {
       "i": "Q:SLVO",
       "n": "ETRACS Silver Shares Covered Call ETNs due April 21, 2033"
     },
@@ -54681,10 +54637,6 @@
       "n": "iShares MSCI Turkey ETF"
     },
     {
-      "i": "Q:TURB",
-      "n": "Turbo Energy, S.A. - American Depositary Shares"
-    },
-    {
       "i": "Q:TURF",
       "n": "T. Rowe Price Natural Resources ETF"
     },
@@ -54943,6 +54895,10 @@
     {
       "i": "Q:UPWK",
       "n": "Upwork Inc."
+    },
+    {
+      "i": "Q:UPXI",
+      "n": "Upexi, Inc."
     },
     {
       "i": "Q:URBN",
@@ -58474,7 +58430,7 @@
     },
     {
       "i": "Z:FLQL",
-      "n": "Franklin U.S. Large Cap Multifactor Index ETF"
+      "n": "Franklin Core U.S. Enhanced Equity ETF"
     },
     {
       "i": "Z:FLQM",
