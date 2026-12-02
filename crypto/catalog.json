@@ -3041,6 +3041,11 @@
       "k": "플루언트"
     },
     {
+      "e": "Bless",
+      "i": "BT:BLESS-KRW",
+      "k": "블레스"
+    },
+    {
       "e": "Bluefin",
       "i": "BT:BLUE-KRW",
       "k": "블루핀"
@@ -6074,6 +6079,11 @@
       "e": "Render Token",
       "i": "UP:RENDER-KRW",
       "k": "렌더토큰"
+    },
+    {
+      "e": "Ritual",
+      "i": "UP:RITUAL-KRW",
+      "k": "리추얼"
     },
     {
       "e": "Ripple USD",

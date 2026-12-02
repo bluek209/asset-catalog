@@ -693,10 +693,6 @@
       "n": "New Found Gold Corp Common Shares"
     },
     {
-      "i": "A:NG",
-      "n": "Novagold Resources Inc."
-    },
-    {
       "i": "A:NHC",
       "n": "National HealthCare Corporation Common Stock"
     },
@@ -8153,10 +8149,6 @@
       "n": "엔알비"
     },
     {
-      "i": "KQ:475250",
-      "n": "하나33호스팩"
-    },
-    {
       "i": "KQ:475400",
       "n": "씨메스로보틱스"
     },
@@ -12025,6 +12017,14 @@
       "n": "TIGER 글로벌LLM액티브"
     },
     {
+      "i": "KS:0273G0",
+      "n": "IBK K-AI반도체코어테크TOP3채권혼합50"
+    },
+    {
+      "i": "KS:0273T0",
+      "n": "TIGER 미국3개지수액티브"
+    },
+    {
       "i": "KS:027410",
       "n": "BGF"
     },
@@ -12035,6 +12035,10 @@
     {
       "i": "KS:027970",
       "n": "한국제지"
+    },
+    {
+      "i": "KS:0279G0",
+      "n": "ACE 미국AI TOP6 Plus"
     },
     {
       "i": "KS:028050",
@@ -18623,10 +18627,6 @@
     {
       "i": "N:AERO",
       "n": "Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)"
-    },
-    {
-      "i": "N:AES",
-      "n": "The AES Corporation Common Stock"
     },
     {
       "i": "N:AESI",
@@ -25521,10 +25521,6 @@
       "n": "Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares"
     },
     {
-      "i": "N:PBT",
-      "n": "Permian Basin Royalty Trust Common Stock"
-    },
-    {
       "i": "N:PCF",
       "n": "High Income Securities Fund Common Stock"
     },
@@ -27123,10 +27119,6 @@
     {
       "i": "N:SSMR",
       "n": "Sunshine Silver Mining & Refining Company Common Stock"
-    },
-    {
-      "i": "N:SST",
-      "n": "System1, Inc. Class A Common Stock"
     },
     {
       "i": "N:SSTK",
@@ -30129,6 +30121,10 @@
       "n": "Calamos Nasdaq-100 Structured Alt Protection ETF September"
     },
     {
+      "i": "P:CPQL",
+      "n": "Counterpoint Quantitative Large Equity ETF"
+    },
+    {
       "i": "P:CPRA",
       "n": "Calamos Russell 2000 Structured Alt Protection ETF - April"
     },
@@ -30807,6 +30803,10 @@
     {
       "i": "P:DRES",
       "n": "GMO Domestic Resilience ETF"
+    },
+    {
+      "i": "P:DRFT",
+      "n": "The Sector Rotation Long/Short ETF"
     },
     {
       "i": "P:DRIP",
@@ -32673,12 +32673,20 @@
       "n": "Goldman Sachs Securitized Income ETF"
     },
     {
+      "i": "P:GSEF",
+      "n": "GuideStone Funds Equity Index ETF"
+    },
+    {
       "i": "P:GSEU",
       "n": "Goldman Sachs ActiveBeta Europe Equity ETF"
     },
     {
       "i": "P:GSG",
       "n": "iShares GSCI Commodity-Indexed Trust Fund"
+    },
+    {
+      "i": "P:GSGF",
+      "n": "GuideStone Funds Growth Equity Index ETF"
     },
     {
       "i": "P:GSIE",
@@ -32711,6 +32719,14 @@
     {
       "i": "P:GSUI",
       "n": "Grayscale Sui Staking ETF"
+    },
+    {
+      "i": "P:GSVF",
+      "n": "GuideStone Funds Value Equity Index ETF"
+    },
+    {
+      "i": "P:GSXF",
+      "n": "GuideStone Funds International Equity Index ETF"
     },
     {
       "i": "P:GSY",
@@ -41501,10 +41517,6 @@
       "n": "BTCS Inc."
     },
     {
-      "i": "Q:BTCT",
-      "n": "BTC Digital Ltd. - Ordinary Shares"
-    },
-    {
       "i": "Q:BTDL",
       "n": "GraniteShares 2x Long BTDR Daily ETF"
     },
@@ -42765,10 +42777,6 @@
       "n": "Skyline Builders Group Holding Limited - Class A Ordinary Shares"
     },
     {
-      "i": "Q:CRMT",
-      "n": "America's Car-Mart, Inc."
-    },
-    {
       "i": "Q:CRNC",
       "n": "Cerence Inc."
     },
@@ -43429,10 +43437,6 @@
       "n": "DarkHorse Technologies Inc. - Common Shares"
     },
     {
-      "i": "Q:DRMA",
-      "n": "Dermata Therapeutics, Inc."
-    },
-    {
       "i": "Q:DRNZ",
       "n": "REX Drone ETF"
     },
@@ -43459,10 +43463,6 @@
     {
       "i": "Q:DSGN",
       "n": "Design Therapeutics, Inc."
-    },
-    {
-      "i": "Q:DSGR",
-      "n": "Distribution Solutions Group, Inc."
     },
     {
       "i": "Q:DSGX",
@@ -44335,10 +44335,6 @@
     {
       "i": "Q:FBLA",
       "n": "FB Bancorp, Inc."
-    },
-    {
-      "i": "Q:FBLG",
-      "n": "FibroBiologics, Inc."
     },
     {
       "i": "Q:FBNC",
@@ -45269,6 +45265,10 @@
       "n": "GBank Financial Holdings Inc."
     },
     {
+      "i": "Q:GBLI",
+      "n": "Global Indemnity Group, LLC - Class A Common Shares"
+    },
+    {
       "i": "Q:GBUG",
       "n": "Sprott Active Gold & Silver Miners ETF"
     },
@@ -46013,10 +46013,6 @@
       "n": "SUPER HI INTERNATIONAL HOLDING LTD. - American Depositary Shares"
     },
     {
-      "i": "Q:HDRN",
-      "n": "Hadron Energy, Inc."
-    },
-    {
       "i": "Q:HDSN",
       "n": "Hudson Technologies, Inc."
     },
@@ -46087,6 +46083,10 @@
     {
       "i": "Q:HIFS",
       "n": "Hingham Institution for Savings"
+    },
+    {
+      "i": "Q:HIHO",
+      "n": "Highway Holdings Limited"
     },
     {
       "i": "Q:HIMX",
@@ -47157,6 +47157,10 @@
       "n": "Snow Rothschild Acquisition Corp. - Class A Ordinary Shares"
     },
     {
+      "i": "Q:ISPC",
+      "n": "iSpecimen Inc."
+    },
+    {
       "i": "Q:ISPR",
       "n": "Ispire Technology Inc."
     },
@@ -47475,6 +47479,10 @@
     {
       "i": "Q:JZXN",
       "n": "Jiuzi Holdings, Inc. - Ordinary Shares"
+    },
+    {
+      "i": "Q:KALA",
+      "n": "KALA BIO, Inc."
     },
     {
       "i": "Q:KALU",
@@ -50973,10 +50981,6 @@
       "n": "Preformed Line Products Company"
     },
     {
-      "i": "Q:PLRX",
-      "n": "Pliant Therapeutics, Inc."
-    },
-    {
       "i": "Q:PLRZ",
       "n": "Polyrizon Ltd. - Ordinary Shares"
     },
@@ -51041,12 +51045,20 @@
       "n": "GraniteShares YieldBOOST PLTR ETF"
     },
     {
+      "i": "Q:PMA",
+      "n": "PMA Graphene Technology Group Inc. - Class A Ordinary Shares"
+    },
+    {
       "i": "Q:PMAX",
       "n": "Powell Max Limited - Class A Ordinary Shares"
     },
     {
       "i": "Q:PMBS",
       "n": "PIMCO Mortgage-Backed Securities Active Exchange-Traded Fund"
+    },
+    {
+      "i": "Q:PMCB",
+      "n": "PharmaCyte Biotech, Inc."
     },
     {
       "i": "Q:PMN",
@@ -51339,10 +51351,6 @@
     {
       "i": "Q:PSMT",
       "n": "PriceSmart, Inc."
-    },
-    {
-      "i": "Q:PSNL",
-      "n": "Personalis, Inc."
     },
     {
       "i": "Q:PSNY",
@@ -52253,6 +52261,10 @@
       "n": "Rockwell Medical, Inc."
     },
     {
+      "i": "Q:RMTX",
+      "n": "Remix Therapeutics, Inc."
+    },
+    {
       "i": "Q:RNA",
       "n": "Atrium Therapeutics, Inc."
     },
@@ -52295,6 +52307,10 @@
     {
       "i": "Q:RNXT",
       "n": "RenovoRx, Inc."
+    },
+    {
+      "i": "Q:ROAD",
+      "n": "Construction Partners, Inc."
     },
     {
       "i": "Q:ROBT",
@@ -55949,6 +55965,10 @@
       "n": "XFUNDS 1-3 Month BOX ETF"
     },
     {
+      "i": "Q:XCUR",
+      "n": "Exicure, Inc."
+    },
+    {
       "i": "Q:XDEF",
       "n": "Xtrackers Europe Defense Technologies ETF"
     },
@@ -57887,6 +57907,10 @@
     {
       "i": "Z:DIHP",
       "n": "Dimensional International High Profitability ETF"
+    },
+    {
+      "i": "Z:DINK",
+      "n": "Roundhill S&P 500 Defensive Income ETF"
     },
     {
       "i": "Z:DINT",
