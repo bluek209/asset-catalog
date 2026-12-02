@@ -1511,6 +1511,11 @@
       "k": "모멘텀"
     },
     {
+      "e": "Monad",
+      "i": "BN:MON-USDT",
+      "k": "모나드"
+    },
+    {
       "e": "Morpho",
       "i": "BN:MORPHO-USDT",
       "k": "모포"
@@ -4381,6 +4386,11 @@
       "k": "렌조"
     },
     {
+      "e": "Ritual",
+      "i": "BT:RITUAL-KRW",
+      "k": "리추얼"
+    },
+    {
       "e": "iExec RLC",
       "i": "BT:RLC-KRW",
       "k": "아이젝"
@@ -5764,6 +5774,11 @@
       "e": "MegaETH",
       "i": "UP:MEGA-KRW",
       "k": "메가이더"
+    },
+    {
+      "e": "Memecoin",
+      "i": "UP:MEME2-KRW",
+      "k": "밈코인"
     },
     {
       "e": "Meteora",

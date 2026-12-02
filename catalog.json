@@ -39469,6 +39469,10 @@
       "n": "EA Astoria Beacon Dynamic Core US Fixed Income ETF"
     },
     {
+      "i": "Q:AGII",
+      "n": "REX AI Growth & Income ETF"
+    },
+    {
       "i": "Q:AGIO",
       "n": "Agios Pharmaceuticals, Inc."
     },
@@ -39527,6 +39531,10 @@
     {
       "i": "Q:AGPU",
       "n": "Axe Compute Inc."
+    },
+    {
+      "i": "Q:AGXI",
+      "n": "Ace Green Holdings, Inc."
     },
     {
       "i": "Q:AGYS",
@@ -42125,6 +42133,10 @@
       "n": "Compugen Ltd. - Ordinary Shares"
     },
     {
+      "i": "Q:CGII",
+      "n": "REX Crypto Growth & Income ETF"
+    },
+    {
       "i": "Q:CGNT",
       "n": "Cognyte Software Ltd. - Ordinary Shares"
     },
@@ -44643,6 +44655,10 @@
     {
       "i": "Q:FIGX",
       "n": "FIGX Capital Acquisition Corp. - Class A ordinary share"
+    },
+    {
+      "i": "Q:FII",
+      "n": "REX FANG & Innovation Growth & Income ETF"
     },
     {
       "i": "Q:FIMU",
@@ -49421,6 +49437,10 @@
       "n": "Nasdaq, Inc."
     },
     {
+      "i": "Q:NDII",
+      "n": "REX Nasdaq-100 Growth & Income ETF"
+    },
+    {
       "i": "Q:NDLS",
       "n": "Noodles & Company - Class A Common Stock"
     },
@@ -49599,6 +49619,10 @@
     {
       "i": "Q:NKTX",
       "n": "Nkarta, Inc."
+    },
+    {
+      "i": "Q:NLST",
+      "n": "Netlist, Inc."
     },
     {
       "i": "Q:NMAD",
@@ -51883,6 +51907,10 @@
     {
       "i": "Q:RACD",
       "n": "Research Alliance Corporation IV - Class A Ordinary Shares"
+    },
+    {
+      "i": "Q:RACV",
+      "n": "Research Alliance Corporation V - Ordinary Shares"
     },
     {
       "i": "Q:RADD",
