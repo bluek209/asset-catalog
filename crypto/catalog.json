@@ -196,9 +196,9 @@
       "k": "ANTB"
     },
     {
-      "e": "ApeCoin",
+      "e": "APE",
       "i": "BN:APE-USDT",
-      "k": "에이프코인"
+      "k": "APE"
     },
     {
       "e": "API3",
@@ -2821,11 +2821,6 @@
       "k": "앵커"
     },
     {
-      "e": "ApeCoin",
-      "i": "BT:APE-KRW",
-      "k": "에이프코인"
-    },
-    {
       "e": "API3",
       "i": "BT:API3-KRW",
       "k": "에이피아이쓰리"
@@ -3499,6 +3494,11 @@
       "e": "Falcon Finance",
       "i": "BT:FF-KRW",
       "k": "팔콘파이낸스"
+    },
+    {
+      "e": "Fight",
+      "i": "BT:FIGHT-KRW",
+      "k": "파이트"
     },
     {
       "e": "Filecoin",

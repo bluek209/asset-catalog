@@ -19890,7 +19890,7 @@
     },
     {
       "i": "N:BN",
-      "n": "Brookfield Corporation Class A Limited Voting Shares"
+      "n": "Brookfield Corporation Ltd. Class A Limited Voting Shares"
     },
     {
       "i": "N:BNED",
@@ -19907,10 +19907,6 @@
     {
       "i": "N:BNS",
       "n": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares"
-    },
-    {
-      "i": "N:BNT",
-      "n": "Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares"
     },
     {
       "i": "N:BNY",
@@ -24845,6 +24841,10 @@
       "n": "Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest"
     },
     {
+      "i": "N:NG",
+      "n": "NovaGold Corp Voting Common Stock"
+    },
+    {
       "i": "N:NGG",
       "n": "National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares"
     },
@@ -25122,7 +25122,7 @@
     },
     {
       "i": "N:NVGS",
-      "n": "Navigator Holdings Ltd. Ordinary Shares (Marshall Islands)"
+      "n": "Navigator Gas plc Ordinary Shares"
     },
     {
       "i": "N:NVO",
@@ -25519,6 +25519,10 @@
     {
       "i": "N:PBR-A",
       "n": "Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares"
+    },
+    {
+      "i": "N:PBT",
+      "n": "PBT Land and Minerals, Inc. Class A Common Stock"
     },
     {
       "i": "N:PCF",
@@ -30121,6 +30125,10 @@
       "n": "Calamos Nasdaq-100 Structured Alt Protection ETF September"
     },
     {
+      "i": "P:CPQI",
+      "n": "Counterpoint Quantitative International Equity ETF"
+    },
+    {
       "i": "P:CPQL",
       "n": "Counterpoint Quantitative Large Equity ETF"
     },
@@ -33953,6 +33961,10 @@
       "n": "JPMorgan International Dynamic ETF"
     },
     {
+      "i": "P:JIDG",
+      "n": "John Hancock International Dynamic Growth Select ETF"
+    },
+    {
       "i": "P:JIG",
       "n": "JPMorgan International Growth ETF"
     },
@@ -34747,6 +34759,10 @@
     {
       "i": "P:MLRG",
       "n": "iShares MSCI USA ETF"
+    },
+    {
+      "i": "P:MLRX",
+      "n": "iShares MSCI USA Select Screened ETF"
     },
     {
       "i": "P:MMCA",
@@ -41409,10 +41425,6 @@
       "n": "Burney U.S. Equity Select ETF"
     },
     {
-      "i": "Q:BREZ",
-      "n": "Breeze Acquisition Corp. II - Ordinary Shares"
-    },
-    {
       "i": "Q:BRHY",
       "n": "iShares High Yield Active ETF"
     },
@@ -42027,10 +42039,6 @@
     {
       "i": "Q:CELH",
       "n": "Celsius Holdings, Inc."
-    },
-    {
-      "i": "Q:CELU",
-      "n": "Celularity Inc. - Class A Common Stock"
     },
     {
       "i": "Q:CENN",
@@ -43835,6 +43843,10 @@
     {
       "i": "Q:ELPW",
       "n": "Elong Power Holding Limited - Class A Ordinary Shares"
+    },
+    {
+      "i": "Q:ELRY",
+      "n": "Elroy Air, Inc."
     },
     {
       "i": "Q:ELTK",
@@ -47065,10 +47077,6 @@
       "n": "Century Therapeutics, Inc."
     },
     {
-      "i": "Q:IPST",
-      "n": "IP Strategy Holdings, Inc."
-    },
-    {
       "i": "Q:IPVV",
       "n": "InterPrivate Investment Partners V, Inc. - Class A Ordinary Shares"
     },
@@ -47083,10 +47091,6 @@
     {
       "i": "Q:IPX",
       "n": "IperionX Limited - American Depositary Share"
-    },
-    {
-      "i": "Q:IPXG",
-      "n": "Inection Point Acquisition Corp. VII - Class A Ordinary Shares"
     },
     {
       "i": "Q:IQ",
@@ -47111,10 +47115,6 @@
     {
       "i": "Q:IQQQ",
       "n": "ProShares Nasdaq-100 High Income ETF"
-    },
-    {
-      "i": "Q:IQST",
-      "n": "iQSTEL Inc."
     },
     {
       "i": "Q:IRD",
@@ -48193,6 +48193,10 @@
       "n": "Manhattan Bridge Capital, Inc"
     },
     {
+      "i": "Q:LOBO",
+      "n": "LOBO TECHNOLOGIES LTD. - Class A Ordinary Shares"
+    },
+    {
       "i": "Q:LOCO",
       "n": "El Pollo Loco Holdings, Inc."
     },
@@ -48787,10 +48791,6 @@
     {
       "i": "Q:MGTX",
       "n": "MeiraGTx Holdings plc - Ordinary Shares"
-    },
-    {
-      "i": "Q:MGX",
-      "n": "Metagenomi Therapeutics, Inc."
     },
     {
       "i": "Q:MGYR",
@@ -49679,10 +49679,6 @@
     {
       "i": "Q:NOMA",
       "n": "NOMADAR Corp. - Class A Common Stock"
-    },
-    {
-      "i": "Q:NORD",
-      "n": "Nordicus Partners Corporation"
     },
     {
       "i": "Q:NOVT",
@@ -50845,6 +50841,10 @@
       "n": "Pathfinder Disciplined US Equity ETF"
     },
     {
+      "i": "Q:PFDM",
+      "n": "Pathfinder Disciplined Midcap Equity ETF"
+    },
+    {
       "i": "Q:PFF",
       "n": "iShares Preferred and Income Securities ETF"
     },
@@ -51431,10 +51431,6 @@
     {
       "i": "Q:PTLO",
       "n": "Portillo's Inc. - Class A Common Stock"
-    },
-    {
-      "i": "Q:PTN",
-      "n": "Palatin Technologies, Inc."
     },
     {
       "i": "Q:PTNQ",
@@ -52259,10 +52255,6 @@
     {
       "i": "Q:RMBS",
       "n": "Rambus, Inc."
-    },
-    {
-      "i": "Q:RMCF",
-      "n": "Rocky Mountain Chocolate Factory, Inc."
     },
     {
       "i": "Q:RMCO",
@@ -53097,10 +53089,6 @@
       "n": "Solid Power, Inc. - Class A Common Stock"
     },
     {
-      "i": "Q:SLE",
-      "n": "Super League Enterprise, Inc."
-    },
-    {
       "i": "Q:SLGL",
       "n": "Sol-Gel Technologies Ltd. - Ordinary Shares"
     },
@@ -53725,6 +53713,10 @@
       "n": "Sunrise Realty Trust, Inc."
     },
     {
+      "i": "Q:SUPA",
+      "n": "Superplanet, Inc."
+    },
+    {
       "i": "Q:SUPN",
       "n": "Supernus, Inc."
     },
@@ -54031,10 +54023,6 @@
     {
       "i": "Q:TEAM",
       "n": "Atlassian Corporation - Class A Common Stock"
-    },
-    {
-      "i": "Q:TECH",
-      "n": "Bio-Techne Corp"
     },
     {
       "i": "Q:TECX",
@@ -55093,6 +55081,10 @@
       "n": "Virginia National Bankshares Corporation"
     },
     {
+      "i": "Q:VAI",
+      "n": "Valor Energy Incorporated"
+    },
+    {
       "i": "Q:VALN",
       "n": "Valneva SE - American Depositary Shares"
     },
@@ -56107,6 +56099,10 @@
     {
       "i": "Q:XPON",
       "n": "Expion Energy, Inc."
+    },
+    {
+      "i": "Q:XPU",
+      "n": "KICK CPU Index ETF"
     },
     {
       "i": "Q:XQQI",
@@ -57789,6 +57785,10 @@
       "n": "Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly"
     },
     {
+      "i": "Z:DDRX",
+      "n": "Themes Memory ETF"
+    },
+    {
       "i": "Z:DDSQ",
       "n": "Innovator Equity Dual Directional 5 Buffer ETF - Quarterly"
     },
@@ -58323,6 +58323,10 @@
     {
       "i": "Z:FBX",
       "n": "Corgi META 2x Daily ETF"
+    },
+    {
+      "i": "Z:FCEX",
+      "n": "Tradr 2X Long FCEL Daily ETF"
     },
     {
       "i": "Z:FCLD",
@@ -59813,6 +59817,10 @@
       "n": "Direxion META Defined Income Boost ETF"
     },
     {
+      "i": "Z:MEMT",
+      "n": "Tradr Triple Threat 2X Long Memory Daily ETF"
+    },
+    {
       "i": "Z:METG",
       "n": "Leverage Shares 2X Long META Daily ETF"
     },
@@ -59931,6 +59939,10 @@
     {
       "i": "Z:MRGR",
       "n": "ProShares Merger ETF"
+    },
+    {
+      "i": "Z:MRVQ",
+      "n": "Tradr 2X Short MRVL Daily ETF"
     },
     {
       "i": "Z:MRVX",
@@ -60371,6 +60383,10 @@
     {
       "i": "Z:OPEX",
       "n": "Tradr 2X Long OPEN Daily ETF"
+    },
+    {
+      "i": "Z:OPTC",
+      "n": "Themes Optical ETF"
     },
     {
       "i": "Z:OPTO",
@@ -61013,6 +61029,10 @@
       "n": "iShares MSCI USA Quality Factor ETF"
     },
     {
+      "i": "Z:QUAT",
+      "n": "Tradr Triple Threat 2X Long Quantum Daily ETF"
+    },
+    {
       "i": "Z:QUBX",
       "n": "Tradr 2X Long QUBT Daily ETF"
     },
@@ -61459,6 +61479,10 @@
     {
       "i": "Z:SPAL",
       "n": "GraniteShares 2x Long SpaceX Daily ETF"
+    },
+    {
+      "i": "Z:SPAT",
+      "n": "Tradr Triple Threat 2X Long Space Daily ETF"
     },
     {
       "i": "Z:SPBU",
@@ -62121,6 +62145,10 @@
       "n": "VIX Short-Term Futures ETF"
     },
     {
+      "i": "Z:VLOX",
+      "n": "Tradr 2X Long VLO Daily ETF"
+    },
+    {
       "i": "Z:VLUE",
       "n": "iShares MSCI USA Value Factor ETF"
     },
@@ -62535,6 +62563,10 @@
     {
       "i": "Z:XVAD",
       "n": "FT Vest AMD & Target Income ETF"
+    },
+    {
+      "i": "Z:XVAI",
+      "n": "FT Vest ANT & Target Income ETF"
     },
     {
       "i": "Z:XVAP",
