@@ -1869,6 +1869,10 @@
       "n": "태광"
     },
     {
+      "i": "KQ:0231Y0",
+      "n": "신영스팩12호"
+    },
+    {
       "i": "KQ:023410",
       "n": "유진기업"
     },
@@ -22609,14 +22613,6 @@
       "n": "Graphic Packaging Holding Company"
     },
     {
-      "i": "N:GPMT",
-      "n": "Granite Point Mortgage Trust Inc. Common Stock"
-    },
-    {
-      "i": "N:GPMT-PA",
-      "n": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock"
-    },
-    {
       "i": "N:GPN",
       "n": "Global Payments Inc. Common Stock"
     },
@@ -25085,6 +25081,10 @@
       "n": "Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares"
     },
     {
+      "i": "N:NTH",
+      "n": "Nth Cycle Holdings, Inc. Common Stock"
+    },
+    {
       "i": "N:NTR",
       "n": "Nutrien Ltd. Common Shares"
     },
@@ -26803,10 +26803,6 @@
     {
       "i": "N:SIND",
       "n": "Sinda Ltd. Common Stock"
-    },
-    {
-      "i": "N:SITC",
-      "n": "SITE Centers Corp. Common Stock"
     },
     {
       "i": "N:SITE",
@@ -37445,10 +37441,6 @@
       "n": "ROBO Global Artificial Intelligence ETF"
     },
     {
-      "i": "P:THNR",
-      "n": "Amplify Weight Loss Drug & Treatment ETF"
-    },
-    {
       "i": "P:THOR",
       "n": "Thornburg Premium Income Builder ETF"
     },
@@ -37843,10 +37835,6 @@
     {
       "i": "P:UCOP",
       "n": "ProShares Ultra Copper K-1 Free ETF"
-    },
-    {
-      "i": "P:UDI",
-      "n": "USCF Dividend Income Fund"
     },
     {
       "i": "P:UDIV",
@@ -39733,10 +39721,6 @@
       "n": "Alector, Inc."
     },
     {
-      "i": "Q:ALF",
-      "n": "Centurion Acquisition Corp. - Class A Ordinary Shares"
-    },
-    {
       "i": "Q:ALGM",
       "n": "Allegro MicroSystems, Inc."
     },
@@ -40215,10 +40199,6 @@
     {
       "i": "Q:APYX",
       "n": "Apyx Medical Corporation"
-    },
-    {
-      "i": "Q:AQB",
-      "n": "AquaBounty Technologies, Inc."
     },
     {
       "i": "Q:AQLG",
@@ -40977,10 +40957,6 @@
       "n": "BNY Mellon Enhanced Dividend and Income ETF"
     },
     {
-      "i": "Q:BEEM",
-      "n": "Beam Global"
-    },
-    {
       "i": "Q:BEEP",
       "n": "Mobile Infrastructure Corporation"
     },
@@ -41685,6 +41661,10 @@
       "n": "Cabaletta Bio, Inc."
     },
     {
+      "i": "Q:CABR",
+      "n": "Caring Brands, Inc."
+    },
+    {
       "i": "Q:CAC",
       "n": "Camden National Corporation"
     },
@@ -41915,10 +41895,6 @@
     {
       "i": "Q:CCG",
       "n": "Cheche Group Inc. - Class A Ordinary Shares"
-    },
-    {
-      "i": "Q:CCHH",
-      "n": "CCH Holdings Ltd - Class A Ordinary Shares"
     },
     {
       "i": "Q:CCHP",
@@ -42757,10 +42733,6 @@
       "n": "Cricut, Inc. - Class A common stock"
     },
     {
-      "i": "Q:CRDF",
-      "n": "Cardiff Oncology, Inc."
-    },
-    {
       "i": "Q:CRDL",
       "n": "Cardiol Therapeutics Inc. - Class A Common Shares"
     },
@@ -43247,6 +43219,10 @@
     {
       "i": "Q:DFNS",
       "n": "T3 Defense Inc."
+    },
+    {
+      "i": "Q:DFSC",
+      "n": "DEFSEC Technologies Inc. - common stock, no R/S concurrent with offering"
     },
     {
       "i": "Q:DFTX",
@@ -43786,7 +43762,7 @@
     },
     {
       "i": "Q:EHGO",
-      "n": "Eshallgo Inc. - Class A Ordinary Shares"
+      "n": "Eshallgo International Inc - Class A Ordinary Shares"
     },
     {
       "i": "Q:EHLD",
@@ -44515,6 +44491,10 @@
     {
       "i": "Q:FDUS",
       "n": "Fidus Investment Corporation - Closed End Fund"
+    },
+    {
+      "i": "Q:FDVS",
+      "n": "Foodverse Holding Limited - Class A Ordinary Shares"
     },
     {
       "i": "Q:FEAM",
@@ -47091,10 +47071,6 @@
     {
       "i": "Q:IPX",
       "n": "IperionX Limited - American Depositary Share"
-    },
-    {
-      "i": "Q:IQ",
-      "n": "iQIYI, Inc. - American Depositary Shares"
     },
     {
       "i": "Q:IQGR",
@@ -49955,6 +49931,10 @@
     {
       "i": "Q:NWSA",
       "n": "News Corporation - Class A Common Stock"
+    },
+    {
+      "i": "Q:NWTG",
+      "n": "Newton Golf Company, Inc."
     },
     {
       "i": "Q:NXDR",
@@ -52961,10 +52941,6 @@
       "n": "SI-BONE, Inc."
     },
     {
-      "i": "Q:SIDU",
-      "n": "Sidus Space, Inc. - Class A Common Stock"
-    },
-    {
       "i": "Q:SIEB",
       "n": "Siebert Financial Corp."
     },
@@ -54355,10 +54331,6 @@
     {
       "i": "Q:TOYO",
       "n": "TOYO Co., Ltd - Ordinary Shares"
-    },
-    {
-      "i": "Q:TPCS",
-      "n": "TechPrecision Corporation"
     },
     {
       "i": "Q:TPG",
@@ -57613,6 +57585,10 @@
       "n": "Tradr 2X Long CORZ Daily ETF"
     },
     {
+      "i": "Z:CPMN",
+      "n": "WisdomTree Efficient Copper Plus Copper Miners Fund"
+    },
+    {
       "i": "Z:CPSL",
       "n": "Calamos Laddered S&P 500 Structured Alt Protection ETF"
     },
@@ -58923,6 +58899,10 @@
     {
       "i": "Z:HYIN",
       "n": "WisdomTree Private Credit and Alternative Income Fund"
+    },
+    {
+      "i": "Z:HYUG",
+      "n": "Leverage Shares Hyundai Group ETF"
     },
     {
       "i": "Z:IACL",
@@ -61169,6 +61149,10 @@
       "n": "Adaptive Core ETF"
     },
     {
+      "i": "Z:SAMU",
+      "n": "Leverage Shares Samsung Group ETF"
+    },
+    {
       "i": "Z:SATO",
       "n": "Invesco Alerian Galaxy Crypto Economy ETF"
     },
@@ -61331,6 +61315,10 @@
     {
       "i": "Z:SK",
       "n": "Corgi SK hynix 2x Daily ETF"
+    },
+    {
+      "i": "Z:SKHH",
+      "n": "Leverage Shares SK Group ETF"
     },
     {
       "i": "Z:SKHQ",

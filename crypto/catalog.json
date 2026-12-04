@@ -6201,6 +6201,11 @@
       "k": "에스피엑스6900"
     },
     {
+      "e": "Stable",
+      "i": "UP:STABLE-KRW",
+      "k": "스테이블"
+    },
+    {
       "e": "Steem",
       "i": "UP:STEEM-KRW",
       "k": "스팀"
