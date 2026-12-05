@@ -669,10 +669,6 @@
       "n": "Mexco Energy Corporation Common Stock"
     },
     {
-      "i": "A:MYND",
-      "n": "Mynd.ai, Inc. American Depositary Shares"
-    },
-    {
       "i": "A:MYO",
       "n": "Myomo Inc. Common Stock"
     },
@@ -18745,30 +18741,6 @@
       "n": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock"
     },
     {
-      "i": "N:AHT",
-      "n": "Ashford Hospitality Trust Inc Common Stock"
-    },
-    {
-      "i": "N:AHT-PD",
-      "n": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock"
-    },
-    {
-      "i": "N:AHT-PF",
-      "n": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock"
-    },
-    {
-      "i": "N:AHT-PG",
-      "n": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock"
-    },
-    {
-      "i": "N:AHT-PH",
-      "n": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock"
-    },
-    {
-      "i": "N:AHT-PI",
-      "n": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock"
-    },
-    {
       "i": "N:AI",
       "n": "C3.ai, Inc. Class A Common Stock"
     },
@@ -23450,7 +23422,7 @@
     },
     {
       "i": "N:JGH",
-      "n": "Nuveen Global High Income Fund Common Shares of Beneficial Interest"
+      "n": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest"
     },
     {
       "i": "N:JHI",
@@ -24730,7 +24702,7 @@
     },
     {
       "i": "N:NAD",
-      "n": "Nuveen Quality Municipal Income Fund Common Stock"
+      "n": "Nuveen Municipal Income Fund Shares of Beneficial Interest"
     },
     {
       "i": "N:NAN",
@@ -24806,7 +24778,7 @@
     },
     {
       "i": "N:NEA",
-      "n": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01"
+      "n": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest"
     },
     {
       "i": "N:NEE",
@@ -24938,7 +24910,7 @@
     },
     {
       "i": "N:NMI",
-      "n": "Nuveen Municipal Income Fund, Inc. Common Stock"
+      "n": "Nuveen Municipal High Income Fund, Inc. Common Stock"
     },
     {
       "i": "N:NMR",
@@ -25007,10 +24979,6 @@
     {
       "i": "N:NPB",
       "n": "Northpointe Bancshares, Inc. Common Stock"
-    },
-    {
-      "i": "N:NPCT",
-      "n": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest"
     },
     {
       "i": "N:NPFD",
@@ -42069,10 +42037,6 @@
       "n": "Cemtrex Inc."
     },
     {
-      "i": "Q:CETY",
-      "n": "Clean Energy Technologies, Inc."
-    },
-    {
       "i": "Q:CEVA",
       "n": "CEVA, Inc."
     },
@@ -45069,6 +45033,10 @@
       "n": "First Trust BuyWrite Income ETF"
     },
     {
+      "i": "Q:FTHM",
+      "n": "Fathom Holdings Inc."
+    },
+    {
       "i": "Q:FTLF",
       "n": "FitLife Brands, Inc."
     },
@@ -45547,10 +45515,6 @@
     {
       "i": "Q:GLWG",
       "n": "Leverage Shares 2X Long GLW Daily ETF"
-    },
-    {
-      "i": "Q:GLXG",
-      "n": "Galaxy Payroll Group Limited - Class A Ordinary Shares"
     },
     {
       "i": "Q:GLXY",
@@ -49657,6 +49621,10 @@
       "n": "NOMADAR Corp. - Class A Common Stock"
     },
     {
+      "i": "Q:NORD",
+      "n": "Nordicus Partners Corporation"
+    },
+    {
       "i": "Q:NOVT",
       "n": "Novanta Inc. - Common Shares"
     },
@@ -50290,7 +50258,7 @@
     },
     {
       "i": "Q:OPRA",
-      "n": "Opera Limited - American Depositary Shares"
+      "n": "Opera Limited - Ordinary Shares"
     },
     {
       "i": "Q:OPRT",
@@ -52397,6 +52365,10 @@
       "n": "Reservoir Media, Inc.."
     },
     {
+      "i": "Q:RTAC",
+      "n": "Renatus Tactical Acquisition Corp I - Class A Ordinary Shares"
+    },
+    {
       "i": "Q:RTB",
       "n": "RTB Digital, Inc."
     },
@@ -54331,6 +54303,10 @@
     {
       "i": "Q:TOYO",
       "n": "TOYO Co., Ltd - Ordinary Shares"
+    },
+    {
+      "i": "Q:TPCS",
+      "n": "TechPrecision Corporation"
     },
     {
       "i": "Q:TPG",
