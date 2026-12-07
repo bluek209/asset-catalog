@@ -45033,10 +45033,6 @@
       "n": "First Trust BuyWrite Income ETF"
     },
     {
-      "i": "Q:FTHM",
-      "n": "Fathom Holdings Inc."
-    },
-    {
       "i": "Q:FTLF",
       "n": "FitLife Brands, Inc."
     },
@@ -54033,10 +54029,6 @@
       "n": "TFS Financial Corporation"
     },
     {
-      "i": "Q:TGL",
-      "n": "Treasure Global Inc."
-    },
-    {
       "i": "Q:TGRZ",
       "n": "China AI Tigers LLM ETF"
     },
@@ -54495,6 +54487,10 @@
     {
       "i": "Q:TSEM",
       "n": "Tower Semiconductor Ltd. - Ordinary Shares"
+    },
+    {
+      "i": "Q:TSGB",
+      "n": "Treasure Global Inc."
     },
     {
       "i": "Q:TSHA",
