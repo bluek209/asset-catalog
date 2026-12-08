@@ -2126,11 +2126,6 @@
       "k": "SNX"
     },
     {
-      "e": "SNXXB",
-      "i": "BN:SNXXB-USDT",
-      "k": "SNXXB"
-    },
-    {
       "e": "Solana",
       "i": "BN:SOL-USDT",
       "k": "솔라나"
@@ -3494,6 +3489,11 @@
       "e": "Falcon Finance",
       "i": "BT:FF-KRW",
       "k": "팔콘파이낸스"
+    },
+    {
+      "e": "Mind Network",
+      "i": "BT:FHE-KRW",
+      "k": "마인드네트워크"
     },
     {
       "e": "Fight",
@@ -6214,6 +6214,11 @@
       "e": "Xertra",
       "i": "UP:STRAX-KRW",
       "k": "저트라"
+    },
+    {
+      "e": "Starknet",
+      "i": "UP:STRK-KRW",
+      "k": "스타크넷"
     },
     {
       "e": "Stacks",
