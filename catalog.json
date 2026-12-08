@@ -669,6 +669,10 @@
       "n": "Mexco Energy Corporation Common Stock"
     },
     {
+      "i": "A:MYND",
+      "n": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares"
+    },
+    {
       "i": "A:MYO",
       "n": "Myomo Inc. Common Stock"
     },
@@ -26861,6 +26865,10 @@
       "n": "Summit Midstream Corporation Common Stock"
     },
     {
+      "i": "N:SMDS",
+      "n": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares"
+    },
+    {
       "i": "N:SMFG",
       "n": "Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan)"
     },
@@ -39621,10 +39629,6 @@
       "n": "Global X Artificial Intelligence & Technology ETF"
     },
     {
-      "i": "Q:AIRE",
-      "n": "reAlpha Tech Corp."
-    },
-    {
       "i": "Q:AIRG",
       "n": "Airgain, Inc."
     },
@@ -40419,6 +40423,10 @@
     {
       "i": "Q:ATEC",
       "n": "Alphatec Holdings, Inc."
+    },
+    {
+      "i": "Q:ATER",
+      "n": "Aterian, Inc."
     },
     {
       "i": "Q:ATEX",
@@ -41473,10 +41481,6 @@
       "n": "BT Brands, Inc."
     },
     {
-      "i": "Q:BTBT",
-      "n": "Bit Digital, Inc. - Ordinary Share"
-    },
-    {
       "i": "Q:BTCS",
       "n": "BTCS Inc."
     },
@@ -42035,6 +42039,10 @@
     {
       "i": "Q:CETX",
       "n": "Cemtrex Inc."
+    },
+    {
+      "i": "Q:CETY",
+      "n": "Clean Energy Technologies, Inc."
     },
     {
       "i": "Q:CEVA",
@@ -43773,6 +43781,10 @@
       "n": "The Elmet Group Co."
     },
     {
+      "i": "Q:ELOG",
+      "n": "Eastern International Ltd. - Ordinary Shares"
+    },
+    {
       "i": "Q:ELOL",
       "n": "Leverage Shares 100% TSLA AND 100% SPCX Daily ETF"
     },
@@ -44507,10 +44519,6 @@
     {
       "i": "Q:FEX",
       "n": "First Trust Large Cap Core AlphaDEX Fund"
-    },
-    {
-      "i": "Q:FFAI",
-      "n": "Faraday Future Intelligent Electric Inc. - Class A Common Stock"
     },
     {
       "i": "Q:FFBC",
@@ -47233,10 +47241,6 @@
       "n": "Jazz Pharmaceuticals plc - Ordinary Shares"
     },
     {
-      "i": "Q:JBDI",
-      "n": "JBDI Holdings Limited - Class A Ordinary Shares"
-    },
-    {
       "i": "Q:JBHT",
       "n": "J.B. Hunt Transport Services, Inc."
     },
@@ -47670,7 +47674,7 @@
     },
     {
       "i": "Q:KRSA",
-      "n": "Korsana Biosciences, Inc."
+      "n": "Korsana Biosciences, Inc. - Ordinary Shares"
     },
     {
       "i": "Q:KRT",
@@ -49541,6 +49545,10 @@
       "n": "Research Affiliates Deletions ETF"
     },
     {
+      "i": "Q:NIXX",
+      "n": "Nixxy, Inc."
+    },
+    {
       "i": "Q:NKLR",
       "n": "Terra Innovatum Global N.V. - Ordinary shares"
     },
@@ -50153,12 +50161,12 @@
       "n": "Odyssey Marine Exploration, Inc."
     },
     {
-      "i": "Q:OMH",
-      "n": "Ohmyhome Limited - Class A Ordinary Shares"
-    },
-    {
       "i": "Q:OMSE",
       "n": "OMS Energy Technologies Inc. - Ordinary Shares"
+    },
+    {
+      "i": "Q:OMSW",
+      "n": "Ohmyswift Limited - Class A Ordinary Shares"
     },
     {
       "i": "Q:ON",
@@ -53461,6 +53469,10 @@
       "n": "Strata Critical Medical, Inc. - Class A Common Stock"
     },
     {
+      "i": "Q:SRTM",
+      "n": "Stratum Holdings Corp."
+    },
+    {
       "i": "Q:SRTS",
       "n": "Sensus Healthcare, Inc."
     },
@@ -54871,10 +54883,6 @@
     {
       "i": "Q:UPWK",
       "n": "Upwork Inc."
-    },
-    {
-      "i": "Q:UPXI",
-      "n": "Upexi, Inc."
     },
     {
       "i": "Q:URBN",
@@ -56375,6 +56383,10 @@
     {
       "i": "Q:ZYME",
       "n": "Zymeworks Inc."
+    },
+    {
+      "i": "Q:ZYMX",
+      "n": "JBDI Holdings Limited - Class A Ordinary Shares"
     },
     {
       "i": "Q:ZYN",
@@ -58781,6 +58793,10 @@
       "n": "Hartford Equity Premium Income ETF"
     },
     {
+      "i": "Z:HFA",
+      "n": "NAA Allocation ETF"
+    },
+    {
       "i": "Z:HFGO",
       "n": "Hartford Large Cap Growth ETF"
     },
@@ -61141,6 +61157,10 @@
       "n": "Sterling Capital Hedged Equity Premium Income ETF"
     },
     {
+      "i": "Z:SCFL",
+      "n": "Sterling Capital Large Cap Value Focused Factor ETF"
+    },
+    {
       "i": "Z:SCJL",
       "n": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - July Series"
     },
@@ -61161,12 +61181,24 @@
       "n": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series"
     },
     {
+      "i": "Z:SCNC",
+      "n": "Sterling Capital North Carolina Intermediate Tax-Free ETF"
+    },
+    {
       "i": "Z:SCOW",
       "n": "Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF"
     },
     {
       "i": "Z:SCSE",
       "n": "Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series"
+    },
+    {
+      "i": "Z:SCSV",
+      "n": "Sterling Capital Small Cap Value ETF"
+    },
+    {
+      "i": "Z:SCVA",
+      "n": "Sterling Capital Virginia Intermediate Tax-Free ETF"
     },
     {
       "i": "Z:SDVD",

@@ -2751,11 +2751,6 @@
       "k": "어드벤처골드"
     },
     {
-      "e": "AhaToken",
-      "i": "BT:AHT-KRW",
-      "k": "아하토큰"
-    },
-    {
       "e": "Gensyn",
       "i": "BT:AI-KRW",
       "k": "젠신"
@@ -5049,11 +5044,6 @@
       "e": "Adventure Gold",
       "i": "UP:AGLD-KRW",
       "k": "어드벤처골드"
-    },
-    {
-      "e": "AhaToken",
-      "i": "UP:AHT-KRW",
-      "k": "아하토큰"
     },
     {
       "e": "Gensyn",
